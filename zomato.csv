@@ -1,0 +1,21 @@
+name,online_order,book_table,rate,votes,location,rest_type,cuisines,approx_cost(for two people),listed_in(type),phone,dish_liked,address
+Spice Hub,Yes,No,4.1/5,250,BTM,Quick Bites,North Indian,500,Delivery,9876543210,Biryani,BTM Layout
+Food Palace,No,Yes,3.8/5,120,Indiranagar,Casual Dining,Chinese,1200,Dine-out,9876543211,Noodles,Indiranagar
+Burger Point,Yes,No,4.3/5,340,HSR,Quick Bites,Fast Food,400,Delivery,9876543212,Burger,HSR Layout
+Cafe Coffee,Yes,Yes,4.5/5,560,Koramangala,Cafe,Continental,1500,Cafes,9876543213,Coffee,Koramangala
+South Treat,No,No,3.9/5,90,Jayanagar,Casual Dining,South Indian,300,Dine-out,9876543214,Dosa,Jayanagar
+Pizza World,Yes,No,4.2/5,420,Marathahalli,Quick Bites,Italian,800,Delivery,9876543215,Pizza,Marathahalli
+BBQ Nation,No,Yes,4.6/5,890,Whitefield,Casual Dining,BBQ,2000,Buffet,9876543216,Kebab,Whitefield
+Roll Express,Yes,No,3.7/5,150,BTM,Quick Bites,Rolls,350,Delivery,9876543217,Rolls,BTM Layout
+Healthy Bowl,Yes,No,4.0/5,180,HSR,Cafe,Salads,700,Cafes,9876543218,Salad,HSR Layout
+Tandoori Hub,No,Yes,4.4/5,610,Indiranagar,Casual Dining,North Indian,1800,Dine-out,9876543219,Tandoori Chicken,Indiranagar
+Tea Corner,Yes,No,3.6/5,80,Electronic City,Cafe,Beverages,200,Cafes,9876543220,Tea,Electronic City
+Andhra Spice,Yes,Yes,4.3/5,500,BTM,Casual Dining,Andhra,1300,Dine-out,9876543221,Chicken Curry,BTM Layout
+Momo Station,Yes,No,4.1/5,210,Koramangala,Quick Bites,Tibetan,450,Delivery,9876543222,Momos,Koramangala
+Royal Biryani,No,Yes,4.7/5,950,HSR,Casual Dining,Hyderabadi,1600,Dine-out,9876543223,Biryani,HSR Layout
+Juice Junction,Yes,No,3.9/5,110,Jayanagar,Cafe,Beverages,300,Cafes,9876543224,Juices,Jayanagar
+Pasta House,Yes,Yes,4.2/5,370,Whitefield,Casual Dining,Italian,1400,Dine-out,9876543225,Pasta,Whitefield
+Snack Point,No,No,3.5/5,70,Marathahalli,Quick Bites,Street Food,250,Delivery,9876543226,Samosa,Marathahalli
+Arabian Nights,Yes,Yes,4.5/5,720,Indiranagar,Casual Dining,Arabian,1700,Dine-out,9876543227,Shawarma,Indiranagar
+Dosa Plaza,Yes,No,4.0/5,260,BTM,Quick Bites,South Indian,400,Delivery,9876543228,Masala Dosa,BTM Layout
+Ice Cream World,No,No,3.8/5,95,Koramangala,Dessert Parlor,Desserts,350,Desserts,9876543229,Ice Cream,Koramangala
