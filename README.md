@@ -1,0 +1,3 @@
+# Zomato Restaurant Data Analysis 🍽️
+
+This project focuses on analyzing Bangalore restaurant data from Zomato using Python, Data Analysis, Visualization, and Machine Learning techniques. The project includes data cleaning, preprocessing, exploratory data analysis (EDA), feature engineering, and predictive modeling using Random Forest Classifier to identify whether a restaurant is expensive or not. Various visualizations such as rating distributions and online order analysis are created using Matplotlib and Seaborn. Technologies used in this project include Python, Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn. This project helps in understanding restaurant trends, customer preferences, and machine learning implementation on real-world datasets.
